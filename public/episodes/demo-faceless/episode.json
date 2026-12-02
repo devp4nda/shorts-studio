@@ -1,0 +1,45 @@
+{
+  "title": "Cleaner Python Patterns",
+  "hook": "One shift makes your code 10x easier to read",
+  "audioSrc": "episodes/demo-explainer/voiceover.mp3",
+  "captionsSrc": "episodes/demo-explainer/captions.json",
+  "durationSec": 11.003,
+  "accentColor": "#F59E0B",
+  "musicVolume": 0.08,
+  "showSafeZones": false,
+  "scenes": [
+    {
+      "id": "scene-1",
+      "startSec": 0,
+      "endSec": 3.2,
+      "mediaType": "card",
+      "label": "THE PROBLEM",
+      "headline": "Nested if statements hide your real intent",
+      "subtext": "Every extra branch makes the next bug harder to spot.",
+      "kenBurns": "zoom-in",
+      "bgGradient": ["#0F172A", "#1E293B"]
+    },
+    {
+      "id": "scene-2",
+      "startSec": 3.2,
+      "endSec": 6.1,
+      "mediaType": "card",
+      "label": "THE PATTERN",
+      "headline": "Turn branches into data with a dict",
+      "subtext": "Map keys directly to values or handler functions.",
+      "kenBurns": "pan-right",
+      "bgGradient": ["#111827", "#0F3B3E"]
+    },
+    {
+      "id": "scene-3",
+      "startSec": 6.1,
+      "endSec": 11.003,
+      "mediaType": "card",
+      "label": "THE RESULT",
+      "headline": "Faster, cleaner, scales in one line",
+      "subtext": "Drop images or 9:16 B-roll clips here anytime via prep-clip.",
+      "kenBurns": "zoom-out",
+      "bgGradient": ["#18181B", "#27272A"]
+    }
+  ]
+}

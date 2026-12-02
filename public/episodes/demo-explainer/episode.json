@@ -1,0 +1,45 @@
+{
+  "category": "PYTHON TIP",
+  "title": "Stop Writing Nested Ifs",
+  "hook": "Replace messy if/elif chains with a clean dictionary lookup",
+  "audioSrc": "episodes/demo-explainer/voiceover.mp3",
+  "captionsSrc": "episodes/demo-explainer/captions.json",
+  "durationSec": 11.003,
+  "accentColor": "#10B981",
+  "musicVolume": 0.08,
+  "showSafeZones": false,
+  "steps": [
+    {
+      "id": "step-1",
+      "badge": "01 / BEFORE",
+      "title": "Deeply nested if/elif chains",
+      "startSec": 0,
+      "endSec": 3.2,
+      "codeLanguage": "python",
+      "highlightLines": [2, 4, 6],
+      "code": "def get_fee(tier):\n  if tier == \"free\":\n    return 0\n  elif tier == \"pro\":\n    return 19\n  elif tier == \"team\":\n    return 49"
+    },
+    {
+      "id": "step-2",
+      "badge": "02 / AFTER",
+      "title": "Use a dictionary lookup instead",
+      "startSec": 3.2,
+      "endSec": 6.1,
+      "codeLanguage": "python",
+      "highlightLines": [1, 7],
+      "code": "FEES = {\n  \"free\": 0,\n  \"pro\": 19,\n  \"team\": 49,\n}\n\nfee = FEES.get(tier, 0)"
+    },
+    {
+      "id": "step-3",
+      "badge": "03 / WHY IT WINS",
+      "title": "Faster, cleaner, scalable",
+      "startSec": 6.1,
+      "endSec": 11.003,
+      "bullets": [
+        "Runs faster with O(1) hash lookup",
+        "Reads cleaner with zero branch nesting",
+        "Scales by adding 1 key-value entry"
+      ]
+    }
+  ]
+}

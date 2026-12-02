@@ -1,0 +1,8 @@
+{
+  "slug": "demo-explainer",
+  "durationSec": 11.003,
+  "sourceFile": "demo-raw.wav",
+  "createdAt": "2026-12-02T17:50:13.247Z",
+  "audioSrc": "episodes/demo-explainer/voiceover.mp3",
+  "captionsSrc": "episodes/demo-explainer/captions.json"
+}

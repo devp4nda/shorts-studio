@@ -1,0 +1,25 @@
+# Dependencies and environments
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Rendered outputs, raw recordings, and Whisper scratch WAVs
+out/
+*.mp4
+*.mov
+*.mkv
+*.wav
+
+# Remotion cache & logs
+.remotion/
+*.log
+
+# Environment secrets
+.env
+.env.*
+!.env.example
+
+# OS clutter
+.DS_Store
+Thumbs.db

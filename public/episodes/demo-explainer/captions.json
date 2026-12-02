@@ -1,0 +1,156 @@
+[
+  {
+    "text": "Stop",
+    "startMs": 0,
+    "endMs": 400,
+    "timestampMs": 200,
+    "confidence": 0.8237
+  },
+  {
+    "text": " writing",
+    "startMs": 400,
+    "endMs": 660,
+    "timestampMs": 530,
+    "confidence": 0.9588
+  },
+  {
+    "text": " nested",
+    "startMs": 660,
+    "endMs": 1080,
+    "timestampMs": 870,
+    "confidence": 0.9851
+  },
+  {
+    "text": " if",
+    "startMs": 1080,
+    "endMs": 1340,
+    "timestampMs": 1210,
+    "confidence": 0.8937
+  },
+  {
+    "text": " statements",
+    "startMs": 1340,
+    "endMs": 1640,
+    "timestampMs": 1490,
+    "confidence": 0.9983
+  },
+  {
+    "text": " in",
+    "startMs": 1640,
+    "endMs": 2040,
+    "timestampMs": 1840,
+    "confidence": 0.9963
+  },
+  {
+    "text": " Python.",
+    "startMs": 2040,
+    "endMs": 2300,
+    "timestampMs": 2170,
+    "confidence": 0.9335
+  },
+  {
+    "text": " Use",
+    "startMs": 3300,
+    "endMs": 3720,
+    "timestampMs": 3510,
+    "confidence": 0.979
+  },
+  {
+    "text": " a",
+    "startMs": 3720,
+    "endMs": 3880,
+    "timestampMs": 3800,
+    "confidence": 0.9321
+  },
+  {
+    "text": " dictionary",
+    "startMs": 3880,
+    "endMs": 4180,
+    "timestampMs": 4030,
+    "confidence": 0.9329
+  },
+  {
+    "text": " lookup",
+    "startMs": 4180,
+    "endMs": 4680,
+    "timestampMs": 4430,
+    "confidence": 0.7074
+  },
+  {
+    "text": " instead.",
+    "startMs": 4680,
+    "endMs": 5180,
+    "timestampMs": 4930,
+    "confidence": 0.9992
+  },
+  {
+    "text": " It",
+    "startMs": 6240,
+    "endMs": 6400,
+    "timestampMs": 6320,
+    "confidence": 0.9839
+  },
+  {
+    "text": " runs",
+    "startMs": 6400,
+    "endMs": 6580,
+    "timestampMs": 6490,
+    "confidence": 0.9975
+  },
+  {
+    "text": " faster,",
+    "startMs": 6580,
+    "endMs": 6900,
+    "timestampMs": 6740,
+    "confidence": 0.997
+  },
+  {
+    "text": " reads",
+    "startMs": 7580,
+    "endMs": 7840,
+    "timestampMs": 7710,
+    "confidence": 0.9928
+  },
+  {
+    "text": " cleaner,",
+    "startMs": 7840,
+    "endMs": 8200,
+    "timestampMs": 8020,
+    "confidence": 0.9562
+  },
+  {
+    "text": " and",
+    "startMs": 8720,
+    "endMs": 8960,
+    "timestampMs": 8840,
+    "confidence": 0.9981
+  },
+  {
+    "text": " scales",
+    "startMs": 8960,
+    "endMs": 9180,
+    "timestampMs": 9070,
+    "confidence": 0.9985
+  },
+  {
+    "text": " in",
+    "startMs": 9180,
+    "endMs": 9540,
+    "timestampMs": 9360,
+    "confidence": 0.9993
+  },
+  {
+    "text": " one",
+    "startMs": 9540,
+    "endMs": 9700,
+    "timestampMs": 9620,
+    "confidence": 0.9724
+  },
+  {
+    "text": " line.",
+    "startMs": 9700,
+    "endMs": 10060,
+    "timestampMs": 9880,
+    "confidence": 0.9964
+  }
+]

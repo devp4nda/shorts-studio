@@ -1,0 +1,19 @@
+1
+00:00:00,000 --> 00:00:02,040
+Stop writing nested if statements in
+
+2
+00:00:02,040 --> 00:00:02,300
+Python.
+
+3
+00:00:03,300 --> 00:00:05,180
+Use a dictionary lookup instead.
+
+4
+00:00:06,240 --> 00:00:08,960
+It runs faster, reads cleaner, and
+
+5
+00:00:08,960 --> 00:00:10,060
+scales in one line.
