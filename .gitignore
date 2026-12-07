@@ -4,8 +4,10 @@ node_modules/
 __pycache__/
 *.pyc
 
-# Rendered outputs, raw recordings, and Whisper scratch WAVs
+# Rendered outputs, built web assets, raw recordings, and Whisper scratch WAVs
 out/
+dist-web/
+public/episodes/*/raw-upload.*
 *.mp4
 *.mov
 *.mkv
